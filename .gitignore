@@ -1,0 +1,8 @@
+.pio/
+.vscode/.browse.vc.db*
+*.o
+*.elf
+*.bin
+*.hex
+include/config.h
+!include/config.example.h
